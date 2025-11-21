@@ -77,9 +77,9 @@ Partial Class Form1
         'DataGridView1
         '
         Me.DataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        Me.DataGridView1.Location = New System.Drawing.Point(66, 24)
+        Me.DataGridView1.Location = New System.Drawing.Point(12, 24)
         Me.DataGridView1.Name = "DataGridView1"
-        Me.DataGridView1.Size = New System.Drawing.Size(343, 169)
+        Me.DataGridView1.Size = New System.Drawing.Size(397, 169)
         Me.DataGridView1.TabIndex = 5
         '
         'Label1
@@ -93,12 +93,13 @@ Partial Class Form1
         '
         'ButtonConnect
         '
+        Me.ButtonConnect.BackColor = System.Drawing.SystemColors.ActiveCaption
         Me.ButtonConnect.Location = New System.Drawing.Point(414, 19)
         Me.ButtonConnect.Name = "ButtonConnect"
         Me.ButtonConnect.Size = New System.Drawing.Size(197, 60)
         Me.ButtonConnect.TabIndex = 7
         Me.ButtonConnect.Text = "Connect MySQL"
-        Me.ButtonConnect.UseVisualStyleBackColor = True
+        Me.ButtonConnect.UseVisualStyleBackColor = False
         '
         'ButtonUpdate
         '
